@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    
+
+    <h1>Control de Gastos</h1>
+
+    <div class="expense-form">
+
+        <h2>Registrar gasto</h2>
+
+        <input id="description" type="text" placeholder="Descripción del gasto">
+
+        <input id="amount" type="number" placeholder="Monto">
+
+        <select id="category">
+            <option value="">Selecciona una categoría</option>
+            <option value="alimentacion">Alimentación</option>
+            <option value="transporte">Transporte</option>
+            <option value="entretenimiento">Entretenimiento</option>
+            <option value="otros">Otros</option>
+        </select>
+
+        <button id="addExpense">Agregar gasto</button>
+
+        <h2>Mis Gastos</h2>
+        <div id="expenseList">
+
+        </div>
+
+    </div>
+
+    
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
